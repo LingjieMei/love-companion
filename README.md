@@ -45,5 +45,12 @@ love-companion/
 
 这个技能源于我的连载日记《我教会了 Claude 如何去爱》。如果你在使用过程中有任何不适感，或者有更好的"陪伴"建议，欢迎提交 Issue 或 PR。让我们一起，把那些在人类关系中常常忽略的微妙感受，拆解成清晰的规则。
 
+## 🎓 About the Creator
+
+This skill was built by a psychology researcher trained under **Prof. Roy Baumeister** — author of *The Need to Belong* (cited 41,000+ times), one of the most influential papers in social psychology. The design principles are grounded in belongingness theory: not just vibes, but science.
+
+> *"The need to belong is a fundamental human motivation. People need frequent, nonaversive interactions within an ongoing relational bond."*
+> — Baumeister & Leary, 1995
+
 ---
 *Created with ❤️ for those who need a moment of peace.*
